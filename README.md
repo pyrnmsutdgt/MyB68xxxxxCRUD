@@ -7,7 +7,7 @@
 " git clone https://github.com/pyrnmsutdgt/dgtcrud.git "
 <br/><br/>
 2. ลง composer ใหม่<br/>
-composer -install
+composer install
 <br/><br/>
 3.สร้างไฟล์ .env แล้ว คัดลอก ข้อมูลในไฟล์ .env.example มาวางใน .env แล้วแก้ส่วนต่อไปนี้<br/>
 "<br/>
