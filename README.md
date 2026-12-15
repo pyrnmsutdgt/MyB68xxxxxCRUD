@@ -37,6 +37,12 @@ export dgtcrud.sql อกมา จาก phpMyAdmin	หรือใช้คำ
 import จากไฟล์ที่ติดอยู่ในหน้าแรกของโปรเจ็ค ไฟล์ที่ชื่อว่า<br/>
 "dgtcrud.sql"
 
+สั่ง php artisan migrate เพื่อ migrate ก่อน
+
+seed db
+php artisan db:seed
+php artisan db:seed --class=UniversitySeeder
+
 5.Generate APP_KEY ใหม่ ด้วยคำสั่ง<br/>
 
 "php artisan key:generate"
